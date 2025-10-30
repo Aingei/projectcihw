@@ -1,0 +1,21 @@
+- Multi Layer Perceptron (MLP) 
+
+- hidden layer เท่าไรก็ได้
+
+- ตัวแปรทั้งหลายควรจะแก้ไขได้โดยที่ไม่ต้องไม่แก้ที่ตัว
+
+- Predict ระดับน้ำที่สะพานนวรัตน์ ในอีก 7 ชั่วโมงข้างหน้า จาก flood.csv
+
+- Desire Output ดังนั้น data set นี้มี input 8 features ให้ทำ 10% cross validation
+
+- ทำการเปลี่ยนแปลง Hidden nodes รวมทั้ง learning และ Momentum rate เพื่อทดสอบผลกระทบที่เกิดขึ้น
+
+- ควรจะทำการทดลองโดย initialize weight แตกต่างกัน
+
+- ทดลองกับ cross.pat ในการทดลองนี้ให้ทำ 10% cross validation พื่อทดสอบ validity ของ network โดยแสดงเป็น confusion matrix
+
+- ห้ทำการเปลี่ยนแปลงจำนวน hidden layer และ nodes ใน cross.pat เป็นอย่างน้อย
+
+- ทดสอบความเร็วในการ converge และ ความถูกต้อง (accuracy) ของผลลัพธ์ ควรจะทำการ เปลี่ยนแปลงค่า momemtum และ learning rate เพื่อทดสอบผลกระทบที่เกิดขึ้น
+
+- ควรจะทำการทดลองโดย initialize weight แตกต่างกัน
